@@ -34,11 +34,13 @@ Sou um desenvolvedor focado na construção de aplicações robustas e escaláve
 ## 📈 Estatísticas do GitHub
 
 <div align="center">
-  <!-- Gráfico de Sequência de Commits -->
+  <!-- Gráfico de Sequência de Commits (Estável) -->
   <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=ryandevtrab-spec&theme=radium&hide_border=true" alt="Estatísticas de Commits" />
-  
-  <!-- Troféus do GitHub (Outra alternativa visual bem legal) -->
-  <a href="https://github.com/ryandevtrab-spec">
-    <img src="https://github-profile-trophy.vercel.app/?username=ryandevtrab-spec&theme=radium&row=1&column=4&no-frame=true&no-bg=true" alt="Troféus do GitHub" />
-  </a>
+</div>
+
+<br>
+
+<div align="center">
+  <!-- Contador de Visitas no seu perfil -->
+  <img src="https://komarev.com/ghpvc/?username=ryandevtrab-spec&label=VISITAS+NO+PERFIL&color=6DB33F&style=for-the-badge" alt="Contador de Visitas" />
 </div>
