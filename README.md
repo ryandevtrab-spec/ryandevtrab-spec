@@ -39,9 +39,11 @@ Meu trabalho envolve projetar APIs RESTful, estruturar regras de negócio, model
 ### 📚 BookCycle
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-BOOKCYCLE-6DB33F?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img
+    src="https://img.shields.io/badge/BOOKCYCLE-Featured_Project-6DB33F?style=for-the-badge&logo=bookstack&logoColor=white"
+    alt="BookCycle Featured Project"
+  />
 </p>
-
 Uma plataforma desenvolvida para modernizar a comercialização e a reutilização de livros usados.
 
 **Principais objetivos e funcionalidades:**
