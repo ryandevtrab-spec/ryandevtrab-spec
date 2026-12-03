@@ -1,46 +1,128 @@
-# Olá, eu sou o Ryan 👋
+# 👨‍💻 Ryan Medeiros
 
-Sou um desenvolvedor focado na construção de aplicações robustas e escaláveis, com forte experiência no ecossistema Java. Atualmente, dedico grande parte do meu tempo projetando APIs RESTful e estruturando regras de negócio complexas.
+### Backend Developer | Java & Spring Ecosystem
 
-## 🚀 Sobre mim
-- 💻 **Foco de Atuação:** Desenvolvimento Backend, Modelagem de Banco de Dados e Arquitetura de APIs.
-- 🏗️ **O que estou construindo:** Atualmente focado no **BookCycle**, uma plataforma completa para gerenciamento de pedidos e troca/venda de livros, integrando sistemas de chamados de suporte, pagamentos e notificações em tempo real.
-- 📚 **O que estou estudando agora:** Aprofundando meus conhecimentos em **Spring Boot, Spring Security, Docker e AWS**.
-- 🧶 **Fora do código:** Nas horas vagas, gosto de desligar as telas e focar em trabalhos manuais, especialmente **crochê e artes manuais**.
-- 📫 **Como me encontrar:** [LinkedIn](https://www.linkedin.com/in/ryan-medeiros-1679113b8/) | [ryan.dev.trab@gmail.com](mailto:ryan.dev.trab@gmail.com)
-- 🌐 **Meu Portfólio:** [ryancode.netlify.app](https://ryancode.netlify.app/)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Building+Scalable+REST+APIs;Spring+Boot+%7C+Spring+Security;Turning+Ideas+Into+Solutions" alt="Typing SVG" />
+</p>
 
-## 🛠️ Tecnologias e Ferramentas
+<p align="center">
+  <a href="https://www.linkedin.com/in/ryan-medeiros-1679113b8/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ryan.dev.trab@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://ryancode.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-6DB33F?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
-**Linguagens & Frameworks:**
-- ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-- ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-- ![Spring Boot](https://img.shields.io/badge/springboot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) 
-- ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=Spring-Security&logoColor=white)
+---
 
-**Banco de Dados, Cloud & Infra:**
-- ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=mysql&logoColor=white)
-- ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) (JPA / JPQL)
-- ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-- ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+## 🚀 About Me
 
-**Versionamento, Ferramentas & Arquitetura:**
-- ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-- ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-- ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-- 🧩 Arquitetura RESTful & Tratamento de Exceções
-- 🔒 Segurança de Dados via DTOs
+Desenvolvedor focado na construção de aplicações **robustas, escaláveis e seguras**, com ênfase no ecossistema Java e no desenvolvimento Backend.
 
-## 📈 Estatísticas do GitHub
+Meu trabalho envolve projetar APIs RESTful, estruturar regras de negócio, modelar bancos de dados e desenvolver soluções que priorizam organização, desempenho e segurança.
 
-<div align="center">
-  <!-- Gráfico de Sequência de Commits (Estável) -->
-  <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=ryandevtrab-spec&theme=radium&hide_border=true" alt="Estatísticas de Commits" />
-</div>
+- 💻 **Main Focus:** Backend Development & Software Architecture.
+- ☕ **Core Stack:** Java, Spring Boot, Spring Security e Hibernate.
+- 🏗️ **Current Project:** BookCycle — plataforma para gerenciamento de pedidos, compra, venda e troca de livros usados.
+- 📚 **Currently Learning:** Spring Security, Docker, AWS e arquitetura de aplicações.
+- 🧶 **Beyond Code:** Crochê e trabalhos manuais.
 
-<br>
+---
 
-<div align="center">
-  <!-- Contador de Visitas no seu perfil -->
-  <img src="https://komarev.com/ghpvc/?username=ryandevtrab-spec&label=VISITAS+NO+PERFIL&color=6DB33F&style=for-the-badge" alt="Contador de Visitas" />
-</div>
+## 🏗️ Featured Project
+
+### 📚 BookCycle
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-BOOKCYCLE-6DB33F?style=for-the-badge&logo=bookstack&logoColor=white" />
+</p>
+
+Uma plataforma desenvolvida para modernizar a comercialização e a reutilização de livros usados.
+
+**Principais objetivos e funcionalidades:**
+
+- 🔐 Autenticação e segurança de usuários.
+- 📦 Gerenciamento de livros e pedidos.
+- 💳 Integração com sistemas de pagamento.
+- 🔔 Notificações em tempo real.
+- 🎧 Integração com sistema de chamados de suporte.
+- ♻️ Incentivo à reutilização de livros e ao acesso democrático à leitura.
+
+**Tecnologias principais:**
+
+`Java` `Spring Boot` `Spring Security` `MySQL` `Hibernate` `REST API`
+
+---
+
+## 🛠️ Tech Stack
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,kotlin,spring,hibernate" />
+</p>
+
+### Database & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,docker,aws" />
+</p>
+
+### Tools & Workflow
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode" />
+</p>
+
+### Architecture & Practices
+
+| Área | Conhecimentos |
+|---|---|
+| API Development | RESTful APIs, HTTP Methods, Status Codes |
+| Persistence | JPA, Hibernate, JPQL |
+| Security | Spring Security, DTOs, BCrypt |
+| Architecture | Camadas, Separação de Responsabilidades |
+| Error Handling | Tratamento Global de Exceções |
+| Database | Modelagem Relacional, SQL |
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ryandevtrab-spec&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryandevtrab-spec&layout=compact&theme=radical&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=ryandevtrab-spec&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ryandevtrab-spec&label=PROFILE+VIEWS&color=6DB33F&style=for-the-badge" alt="Profile Views" />
+</p>
+
+---
+
+## 🌐 Let's Connect!
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ryan-medeiros-1679113b8/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ryan_Medeiros-0A66C2?style=flat-square&logo=linkedin" />
+  </a>
+  <a href="mailto:ryan.dev.trab@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://ryancode.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-ryancode.netlify.app-6DB33F?style=flat-square&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>"Building solutions, one commit at a time."</i> 🚀
+</p>
