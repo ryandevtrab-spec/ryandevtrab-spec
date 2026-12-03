@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/ryan-medeiros-1679113b8/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:ryan.dev.trab@gmail.com">
+  <a href="https://ryan.dev.trab@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://ryancode.netlify.app/">
