@@ -20,7 +20,7 @@
 
 ---
 
-## 🚀 About Me
+## 🚀 Sobre mim
 
 Desenvolvedor focado na construção de aplicações **robustas, escaláveis e seguras**, com ênfase no ecossistema Java e no desenvolvimento Backend.
 
@@ -29,35 +29,8 @@ Meu trabalho envolve projetar APIs RESTful, estruturar regras de negócio, model
 - 💻 **Main Focus:** Backend Development & Software Architecture.
 - ☕ **Core Stack:** Java, Spring Boot, Spring Security e Hibernate.
 - 🏗️ **Current Project:** BookCycle — plataforma para gerenciamento de pedidos, compra, venda e troca de livros usados.
-- 📚 **Currently Learning:** Spring Security, Docker, AWS e arquitetura de aplicações.
-- 🧶 **Beyond Code:** Crochê e trabalhos manuais.
+- 📚 **Currently Learning:** Spring Security, Docker, AWS e arquitetura de aplicações.<br>
 
----
-
-## 🏗️ Featured Project
-
-### 📚 BookCycle
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/BOOKCYCLE-Featured_Project-6DB33F?style=for-the-badge&logo=bookstack&logoColor=white"
-    alt="BookCycle Featured Project"
-  />
-</p>
-Uma plataforma desenvolvida para modernizar a comercialização e a reutilização de livros usados.
-
-**Principais objetivos e funcionalidades:**
-
-- 🔐 Autenticação e segurança de usuários.
-- 📦 Gerenciamento de livros e pedidos.
-- 💳 Integração com sistemas de pagamento.
-- 🔔 Notificações em tempo real.
-- 🎧 Integração com sistema de chamados de suporte.
-- ♻️ Incentivo à reutilização de livros e ao acesso democrático à leitura.
-
-**Tecnologias principais:**
-
-`Java` `Spring Boot` `Spring Security` `MySQL` `Hibernate` `REST API`
 
 ---
 
@@ -66,7 +39,7 @@ Uma plataforma desenvolvida para modernizar a comercialização e a reutilizaç�
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,kotlin,spring,hibernate" />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,spring" />
 </p>
 
 ### Database & Infrastructure
@@ -78,7 +51,7 @@ Uma plataforma desenvolvida para modernizar a comercialização e a reutilizaç�
 ### Tools & Workflow
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode,androidstudio" />
 </p>
 
 ### Architecture & Practices
