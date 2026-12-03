@@ -93,7 +93,11 @@ Uma plataforma desenvolvida para modernizar a comercialização e a reutilizaç�
 | Database | Modelagem Relacional, SQL |
 
 ---
+<h2 align="center">📊 GitHub Analytics</h2>
 
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub Statistics" />
+</p>
 ## 📊 GitHub Analytics
 
 <p align="center">
