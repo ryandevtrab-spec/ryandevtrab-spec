@@ -34,9 +34,6 @@ Sou um desenvolvedor focado na construção de aplicações robustas e escaláve
 ## 📈 Estatísticas do GitHub
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ryandevtrab-spec&show_icons=true&theme=radium&include_all_commits=true&count_private=true"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryandevtrab-spec&layout=compact&langs_count=7&theme=radium"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ryandevtrab-spec&show_icons=true&theme=radium&include_all_commits=true&count_private=true&v=1"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryandevtrab-spec&layout=compact&langs_count=7&theme=radium&v=1"/>
 </div>
-
----
-⭐️ *Desenvolvendo soluções consistentes, de requisição a requisição.*
