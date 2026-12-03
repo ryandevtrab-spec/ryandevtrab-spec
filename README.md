@@ -93,19 +93,13 @@ Uma plataforma desenvolvida para modernizar a comercialização e a reutilizaç�
 | Database | Modelagem Relacional, SQL |
 
 ---
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<p align="center">
-  <img src="./profile/stats.svg" alt="GitHub Statistics" />
-</p>
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ryandevtrab-spec&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryandevtrab-spec&layout=compact&theme=radical&hide_border=true" alt="Most Used Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ryandevtrab&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryandevtrab&layout=compact&theme=radical&hide_border=true" alt="Most Used Languages" />
 </p>
-
 <p align="center">
   <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=ryandevtrab-spec&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
