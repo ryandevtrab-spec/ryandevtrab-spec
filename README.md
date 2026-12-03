@@ -115,16 +115,16 @@ Uma plataforma desenvolvida para modernizar a comercialização e a reutilizaç�
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ryan-medeiros-1679113b8/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ryan_Medeiros-0A66C2?style=flat-square&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Ryan_Medeiros-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:ryan.dev.trab@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   <a href="https://ryancode.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-ryancode.netlify.app-6DB33F?style=flat-square&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-6DB33F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
 
 <p align="center">
-  <i>"Building solutions, one commit at a time."</i> 🚀
+  <i>Building solutions, one commit at a time.</i> 🚀
 </p>
