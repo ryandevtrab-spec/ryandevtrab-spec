@@ -76,21 +76,3 @@ Meu trabalho envolve projetar APIs RESTful, estruturar regras de negócio, model
 
 
 ---
-
-## 🌐 Let's Connect!
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ryan-medeiros-1679113b8/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ryan_Medeiros-0A66C2?style=flat-square&logo=linkedin" />
-  </a>
-  <a href="mailto:ryan.dev.trab@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://ryancode.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-ryancode.netlify.app-6DB33F?style=flat-square&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <i>"Building solutions, one commit at a time."</i> 🚀
-</p>
