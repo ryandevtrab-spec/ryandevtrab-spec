@@ -34,6 +34,11 @@ Sou um desenvolvedor focado na construção de aplicações robustas e escaláve
 ## 📈 Estatísticas do GitHub
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ryandevtrab-spec&show_icons=true&theme=radium&include_all_commits=true&count_private=true&v=1"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryandevtrab-spec&layout=compact&langs_count=7&theme=radium&v=1"/>
+  <!-- Gráfico de Sequência de Commits -->
+  <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=ryandevtrab-spec&theme=radium&hide_border=true" alt="Estatísticas de Commits" />
+  
+  <!-- Troféus do GitHub (Outra alternativa visual bem legal) -->
+  <a href="https://github.com/ryandevtrab-spec">
+    <img src="https://github-profile-trophy.vercel.app/?username=ryandevtrab-spec&theme=radium&row=1&column=4&no-frame=true&no-bg=true" alt="Troféus do GitHub" />
+  </a>
 </div>
