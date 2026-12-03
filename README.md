@@ -97,20 +97,10 @@ Uma plataforma desenvolvida para modernizar a comercialização e a reutilizaç�
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ryandevtrab-spec&show_icons=true&theme=radical&hide_border=true&include_all_commits=true)](https://github.com/ryandevtrab-spec)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ryandevtrab-spec&layout=compact&theme=radical&hide_border=true)](https://github.com/ryandevtrab-spec)
-
-</div>
-
 <p align="center">
   <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=ryandevtrab-spec&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ryandevtrab-spec&label=PROFILE+VIEWS&color=6DB33F&style=for-the-badge" alt="Profile Views" />
-</p>
 
 ---
 
